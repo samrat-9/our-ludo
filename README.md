@@ -1,2 +1,0 @@
-# our-ludo
-Game
